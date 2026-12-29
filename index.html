@@ -4,255 +4,188 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>오진욱 — Video Editor &amp; Content Designer</title>
-<meta name="description" content="숏폼 영상 편집과 캐러셀 디자인을 하는 오진욱의 포트폴리오입니다.">
+<meta name="description" content="숏폼 영상 편집과 캐러셀 디자인을 하는 오진욱의 포트폴리오입니다. 시각디자인 전공, 편집 디자인 10년차, 콘텐츠 제작 7년차.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-  :root{
-    --bg:#f7f5f1; --ink:#171717; --muted:#6f6a63; --line:#ddd8cf; --accent:#c8102e;
-    --pad:24px; --section:96px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;
-    background:var(--bg);color:var(--ink);line-height:1.65;
-    -webkit-font-smoothing:antialiased;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%
-  }
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
-
-  /* header */
-  header{border-bottom:1px solid var(--line)}
-  header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
-  .wordmark{font-size:17px;font-weight:800;letter-spacing:-.02em;padding:12px 0}
-  .wordmark span{color:var(--accent)}
-  nav{display:flex;gap:28px;font-size:14px;color:var(--muted)}
-  nav a:hover{color:var(--ink)}
-
-  /* intro */
-  .intro{padding-top:88px;padding-bottom:80px}
-  .intro .role{font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:24px}
-  .intro h1{font-size:clamp(52px,10vw,112px);line-height:1.02;letter-spacing:-.045em;font-weight:850}
-  .intro .title{font-size:clamp(20px,3.4vw,30px);font-weight:600;letter-spacing:-.03em;margin-top:20px;color:#33302b}
-  .intro p{max-width:560px;margin-top:28px;font-size:17px;color:var(--muted)}
-
-  /* sections */
-  section{padding:var(--section) 0;border-top:1px solid var(--line)}
-  .sec-head{display:flex;align-items:baseline;gap:20px;margin-bottom:48px}
-  .sec-head .no{font-size:14px;font-weight:800;color:var(--accent);letter-spacing:.1em}
-  .sec-head h2{font-size:clamp(30px,5vw,48px);line-height:1.1;letter-spacing:-.04em;font-weight:850}
-  .sec-head .note{margin-left:auto;font-size:14px;color:var(--muted);text-align:right}
-
-  /* works */
-  .works{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-  .work .frame{aspect-ratio:9/16;background:#111;overflow:hidden}
-  .work iframe{width:100%;height:100%;border:0;display:block}
-  .work figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:16px;border-top:1px solid var(--ink);margin-top:16px}
-  .work figcaption b{font-size:16px;letter-spacing:-.02em}
-  .work figcaption span{font-size:13px;color:var(--muted);white-space:nowrap}
-
-  /* carousel */
-  .sets{display:grid;grid-template-columns:minmax(0,1fr);gap:64px}
-  .sets>*{min-width:0}
-  .set-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:20px}
-  .set-head h3{font-size:20px;letter-spacing:-.03em}
-  .set-head span{font-size:13px;color:var(--muted);text-align:right}
-  .rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .rail::-webkit-scrollbar{display:none}
-  .slide{flex:0 0 min(300px,78vw);width:min(300px,78vw);aspect-ratio:4/5;scroll-snap-align:start;overflow:hidden;background:#e9e4da}
-  .slide img{width:100%;height:100%;object-fit:cover}
-
-  /* services */
-  .services{list-style:none;border-top:1px solid var(--ink)}
-  .services li{display:grid;grid-template-columns:64px 1fr 1.4fr;gap:24px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line)}
-  .services .no{font-size:14px;font-weight:800;color:var(--accent)}
-  .services h3{font-size:22px;letter-spacing:-.03em}
-  .services p{color:var(--muted);font-size:15px}
-
-  /* about */
-  .about{display:grid;grid-template-columns:1fr 1fr;gap:64px}
-  .about p{font-size:17px;color:#33302b}
-  .about p + p{margin-top:20px}
-  .career{list-style:none}
-  .career li{display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
-  .career li:first-child{border-top:1px solid var(--ink)}
-  .career span{color:var(--muted);text-align:right}
-
-  /* contact */
-  .contact .mail{display:inline-block;font-size:clamp(21px,5.6vw,44px);padding-top:10px;font-weight:800;letter-spacing:-.035em;border-bottom:3px solid var(--accent);padding-bottom:6px;word-break:break-all}
-  .contact p{margin-top:24px;color:var(--muted);font-size:15px}
-
-  footer{border-top:1px solid var(--line);padding:32px 0 48px}
-  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-
-  @media (max-width:760px){
-    :root{--pad:20px;--section:56px}
-    header .wrap{flex-wrap:wrap;height:auto;padding-top:6px;padding-bottom:6px}
-    nav{order:2;width:100%;gap:15px;font-size:13.5px;overflow-x:auto;scrollbar-width:none}
-    nav::-webkit-scrollbar{display:none}
-    nav a{padding:10px 2px;white-space:nowrap}
-    .intro{padding-top:48px;padding-bottom:52px}
-    .intro .role{margin-bottom:18px}
-    .intro h1{font-size:clamp(48px,14vw,64px)}
-    .intro .title{font-size:20px;line-height:1.35;margin-top:16px}
-    .intro p{font-size:16px;line-height:1.7;margin-top:22px}
-    .sec-head{flex-wrap:wrap;gap:10px 14px;margin-bottom:32px}
-    .sec-head h2{font-size:30px}
-    .sec-head .note{display:none}
-    .works{grid-template-columns:minmax(0,1fr);gap:44px}
-    .work{width:min(100%,340px);margin-inline:auto}
-    .sets{gap:44px}
-    .set-head{flex-direction:column;gap:4px;margin-bottom:16px}
-    .set-head span{text-align:left}
-    .rail{margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad);scroll-padding-inline:var(--pad);gap:14px}
-    .slide{flex:0 0 min(300px,calc(100vw - 72px));width:min(300px,calc(100vw - 72px))}
-    .services li{grid-template-columns:36px minmax(0,1fr);gap:8px 14px;padding:24px 0}
-    .services h3{font-size:20px}
-    .services p{grid-column:2;font-size:15px;line-height:1.65}
-    .about{grid-template-columns:minmax(0,1fr);gap:36px}
-    .about p{font-size:16px;line-height:1.7}
-    .career li{gap:16px;font-size:15px}
-    .contact .mail{max-width:100%}
-    footer .wrap{flex-direction:column;gap:6px}
-  }
-  @media (max-width:380px){
-    .intro .title{font-size:19px}
-    .sec-head h2{font-size:28px}
-    .work figcaption{flex-direction:column;gap:2px}
-  }
+:root{--bg:#f7f5f1;--ink:#141414;--muted:#6f6a63;--line:#ddd8cf;--accent:#c8102e;--dark:#101012;--pad:24px;--section:96px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip;word-break:keep-all}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+header{position:sticky;top:0;z-index:10;background:rgba(16,16,18,.92);backdrop-filter:blur(10px);color:#f5f2ec}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.wordmark{font-size:17px;font-weight:850;letter-spacing:-.02em}.wordmark span{color:#ff4757}
+nav{display:flex;gap:26px;font-size:14px;color:#b9b4aa}nav a:hover{color:#fff}
+/* hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%,rgba(200,16,46,.45),transparent 60%),radial-gradient(600px 400px at -10% 110%,rgba(200,16,46,.18),transparent),var(--dark);color:#f5f2ec;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;padding-top:76px;padding-bottom:0;align-items:center}
+.role{font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#ff6b7a;margin-bottom:22px}
+.hero h1{font-size:clamp(46px,7.2vw,84px);line-height:1.06;letter-spacing:-.045em;font-weight:880}
+.hero h1 em{font-style:normal;color:#ff4757}
+.hero .name{margin-top:26px;font-size:20px;font-weight:700}.hero .name span{color:#b9b4aa;font-weight:500}
+.hero p.lead{margin-top:14px;max-width:520px;color:#cfcabf;font-size:16.5px}
+.hero .stats{display:flex;gap:36px;margin-top:38px;padding-top:26px;border-top:1px solid #2c2c30}
+.stat b{display:block;font-size:30px;letter-spacing:-.03em}.stat span{font-size:13px;color:#a49f94}
+.phones{display:flex;gap:18px;justify-content:center;align-items:flex-end}
+.phone{width:min(210px,42vw);aspect-ratio:9/16;border-radius:26px;overflow:hidden;border:6px solid #26262a;box-shadow:0 30px 60px rgba(0,0,0,.55);background:#222;flex:none}
+.phone img{width:100%;height:100%;object-fit:cover}
+.phone.a{transform:rotate(-5deg) translateY(26px)}.phone.b{transform:rotate(4deg)}
+.marquee{margin-top:56px;border-top:1px solid #2c2c30;padding:16px 0;white-space:nowrap;overflow:hidden;color:#8f8a80;font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+.marquee div{display:inline-block;animation:slide 28s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:var(--section) 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:20px;margin-bottom:48px}
+.sec-head .no{font-size:14px;font-weight:850;color:var(--accent)}
+.sec-head h2{font-size:clamp(30px,5vw,48px);line-height:1.1;letter-spacing:-.04em;font-weight:870}
+.sec-head .note{margin-left:auto;font-size:14px;color:var(--muted);text-align:right}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.work{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.work .frame{aspect-ratio:9/16;background:#111}.work iframe{width:100%;height:100%;border:0;display:block}
+.work .body{padding:20px}.work .kicker{font-size:12px;font-weight:850;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+.work h3{font-size:19px;letter-spacing:-.02em;margin:6px 0 8px}.work p{color:var(--muted);font-size:14.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.tags span{font-size:12px;font-weight:700;background:#f1ede4;border-radius:999px;padding:4px 10px}
+.formats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
+.format{border:1px dashed #c9c2b4;border-radius:18px;padding:22px;background:#fbf9f5}
+.format .sample{font-size:11px;font-weight:850;letter-spacing:.14em;color:var(--accent)}
+.format h3{font-size:17px;margin:8px 0 6px;letter-spacing:-.02em}.format p{font-size:14px;color:var(--muted)}
+.sets{display:grid;gap:64px}.set-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:20px}
+.set-head h3{font-size:20px;letter-spacing:-.03em}.set-head span{font-size:13px;color:var(--muted);text-align:right}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.slide{flex:0 0 min(300px,78vw);width:min(300px,78vw);aspect-ratio:4/5;scroll-snap-align:start;overflow:hidden;background:#e9e4da;border-radius:14px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.services{list-style:none;border-top:1px solid var(--ink)}
+.services li{display:grid;grid-template-columns:64px 1fr 1.4fr;gap:24px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line)}
+.services .no{font-size:14px;font-weight:850;color:var(--accent)}.services h3{font-size:22px;letter-spacing:-.03em}.services p{color:var(--muted);font-size:15px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px}.about p{font-size:17px;color:#33302b}.about p+p{margin-top:20px}
+.career{list-style:none}.career li{display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
+.career li:first-child{border-top:1px solid var(--ink)}.career span{color:var(--muted);text-align:right}
+.contact{background:var(--dark);color:#f5f2ec;border-top:0}
+.contact .sec-head h2{color:#fff}
+.contact .mail{display:inline-block;font-size:clamp(21px,5.6vw,44px);font-weight:850;letter-spacing:-.035em;border-bottom:3px solid #ff4757;padding-bottom:6px;word-break:break-all}
+.contact p{margin-top:24px;color:#b9b4aa;font-size:15px}
+footer{background:var(--dark);color:#8f8a80;border-top:1px solid #2c2c30;padding:32px 0 48px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+@media(max-width:760px){
+:root{--pad:20px;--section:56px}
+nav{gap:15px;font-size:13px}nav a:nth-child(2){display:none}
+.hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:52px}
+.hero h1{font-size:clamp(42px,12.5vw,58px)}
+.hero .stats{gap:24px}.stat b{font-size:24px}
+.phones{justify-content:flex-start}.phone{width:min(170px,44vw)}
+.sec-head{flex-wrap:wrap;gap:10px 14px;margin-bottom:32px}.sec-head h2{font-size:30px}.sec-head .note{display:none}
+.works{grid-template-columns:1fr;gap:28px}.work{width:min(100%,360px);margin-inline:auto}
+.formats{grid-template-columns:1fr 1fr}
+.sets{gap:44px}.set-head{flex-direction:column;gap:4px;margin-bottom:16px}.set-head span{text-align:left}
+.rail{margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);scroll-padding-inline:var(--pad);gap:14px}
+.slide{flex-basis:min(300px,calc(100vw - 72px));width:min(300px,calc(100vw - 72px))}
+.services li{grid-template-columns:36px 1fr;gap:8px 14px;padding:24px 0}.services p{grid-column:2}
+.about{grid-template-columns:1fr;gap:36px}
+footer .wrap{flex-direction:column;gap:6px}
+}
+@media(max-width:420px){.formats{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<header><div class="wrap">
+<a class="wordmark" href="#">오진욱<span>.</span></a>
+<nav><a href="#works">Works</a><a href="#carousel">Carousel</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
 
-<header>
-  <div class="wrap">
-    <a class="wordmark" href="#">오진욱<span>.</span></a>
-    <nav>
-      <a href="#works">Works</a>
-      <a href="#carousel">Carousel</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<div class="intro wrap">
-  <p class="role">Portfolio</p>
-  <h1>오진욱</h1>
-  <p class="title">Video Editor &amp; Content Designer</p>
-  <p>숏폼 영상 편집과 캐러셀 디자인을 합니다. 시각디자인 전공, 편집 디자인 10년차 디자이너이자 콘텐츠 제작·영상 제작 7년차입니다. 첫 장면의 훅부터 자막의 위치까지, 화면이 읽히는 방식을 설계합니다.</p>
+<div class="hero"><div class="wrap">
+<div>
+<p class="role">Video Editor &amp; Content Designer</p>
+<h1>스크롤을 멈추는<br><em>첫 3초</em>를<br>설계합니다</h1>
+<p class="name">오진욱 <span>— 숏폼 편집 · 캐러셀 디자인</span></p>
+<p class="lead">시각디자인 전공, 편집 디자인 10년차 디자이너이자 콘텐츠 제작 7년차입니다. 첫 장면의 훅부터 자막의 위치까지, 화면이 읽히는 방식을 설계합니다.</p>
+<div class="stats">
+<div class="stat"><b>10년</b><span>편집 디자인</span></div>
+<div class="stat"><b>7년</b><span>콘텐츠 제작</span></div>
+<div class="stat"><b>숏폼·캐러셀</b><span>주요 작업</span></div>
+</div>
+</div>
+<div class="phones" aria-hidden="true">
+<div class="phone a"><img src="carousel/news-1.jpg" alt=""></div>
+<div class="phone b"><img src="carousel/beauty-1.jpg" alt=""></div>
+</div>
+</div>
+<div class="marquee"><div>Reels · Shorts · TikTok · Carousel · Card News · Hook Title · Subtitle Design · Thumbnail ·&nbsp;Reels · Shorts · TikTok · Carousel · Card News · Hook Title · Subtitle Design · Thumbnail ·&nbsp;</div></div>
 </div>
 
-<section id="works">
-  <div class="wrap">
-    <div class="sec-head"><span class="no">01</span><h2>Selected Works</h2><span class="note">숏폼 영상 편집</span></div>
-    <div class="works">
-      <figure class="work">
-        <div class="frame"><iframe src="https://drive.google.com/file/d/1LSvCn8PeibWN5WiP7efEO5t2ouVeHHAo/preview" allow="autoplay; fullscreen" loading="lazy" title="작업물 01"></iframe></div>
-        <figcaption><b>작업물 01</b><span>편집 · 자막 · 타이틀</span></figcaption>
-      </figure>
-      <figure class="work">
-        <div class="frame"><iframe src="https://drive.google.com/file/d/1DRNrF7jFLi_8BDePjAWUSjG-STqeTqLw/preview" allow="autoplay; fullscreen" loading="lazy" title="작업물 02"></iframe></div>
-        <figcaption><b>작업물 02</b><span>편집 · 자막 · 타이틀</span></figcaption>
-      </figure>
-      <figure class="work">
-        <div class="frame"><iframe src="https://drive.google.com/file/d/1IRl5jQr6xEjTFKQEsECbdKjuMRqwh9Tj/preview" allow="autoplay; fullscreen" loading="lazy" title="작업물 03"></iframe></div>
-        <figcaption><b>작업물 03</b><span>편집 · 자막 · 타이틀</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
+<section id="works"><div class="wrap">
+<div class="sec-head"><span class="no">01</span><h2>Selected Works</h2><span class="note">숏폼 영상 편집 · 재생해 확인하세요</span></div>
+<div class="works">
+<article class="work"><div class="frame"><iframe src="https://drive.google.com/file/d/1LSvCn8PeibWN5WiP7efEO5t2ouVeHHAo/preview" allow="autoplay; fullscreen" loading="lazy" title="작업물 01"></iframe></div>
+<div class="body"><p class="kicker">Work 01</p><h3>후킹 타이틀로 여는 숏폼</h3><p>첫 화면 큰 타이틀로 멈추게 하고, 자막 리듬으로 끝까지 끌고 가는 편집입니다.</p>
+<div class="tags"><span>훅 타이틀</span><span>자막</span><span>BGM</span><span>효과음</span></div></div></article>
+<article class="work"><div class="frame"><iframe src="https://drive.google.com/file/d/1DRNrF7jFLi_8BDePjAWUSjG-STqeTqLw/preview" allow="autoplay; fullscreen" loading="lazy" title="작업물 02"></iframe></div>
+<div class="body"><p class="kicker">Work 02</p><h3>컷 리듬으로 만드는 속도감</h3><p>지루한 구간을 덜어내고 장면 전환에 리듬을 줘 이탈 구간을 줄인 편집입니다.</p>
+<div class="tags"><span>컷 편집</span><span>자막</span><span>타이틀</span><span>속도감</span></div></div></article>
+<article class="work"><div class="frame"><iframe src="https://drive.google.com/file/d/1IRl5jQr6xEjTFKQEsECbdKjuMRqwh9Tj/preview" allow="autoplay; fullscreen" loading="lazy" title="작업물 03"></iframe></div>
+<div class="body"><p class="kicker">Work 03</p><h3>자막이 읽히는 화면 설계</h3><p>자막 위치·크기·강조를 디자인 관점에서 잡아, 소리 없이 봐도 읽히는 화면입니다.</p>
+<div class="tags"><span>자막 디자인</span><span>타이포</span><span>BGM</span><span>커버</span></div></div></article>
+</div>
+<div class="formats">
+<div class="format"><p class="sample">Format Sample</p><h3>뉴스 · 이슈형</h3><p>사건·트렌드 소재를 훅 제목과 실제 장면으로 여는 포맷 샘플</p></div>
+<div class="format"><p class="sample">Format Sample</p><h3>정보 · 저장형</h3><p>숫자와 비교로 저장·공유 이유를 만드는 정보형 포맷 샘플</p></div>
+<div class="format"><p class="sample">Format Sample</p><h3>제품 · 리뷰형</h3><p>첫 장면에서 제품과 장점이 바로 보이는 리뷰형 포맷 샘플</p></div>
+<div class="format"><p class="sample">Format Sample</p><h3>브이로그 · 일상형</h3><p>장면 리듬과 자막 톤으로 분위기를 살리는 일상형 포맷 샘플</p></div>
+</div>
+</div></section>
 
-<section id="carousel">
-  <div class="wrap">
-    <div class="sec-head"><span class="no">02</span><h2>Carousel Design</h2><span class="note">스타일 샘플 4종</span></div>
-    <div class="sets">
-      <div>
-        <div class="set-head"><h3>신문 / 매거진형</h3><span>헤드라인 · 타임라인 · A/B 투표</span></div>
-        <div class="rail">
-          <article class="slide"><img src="carousel/news-1.jpg" alt="신문형 캐러셀 샘플 1" loading="lazy"></article>
-          <article class="slide"><img src="carousel/news-2.jpg" alt="신문형 캐러셀 샘플 2" loading="lazy"></article>
-          <article class="slide"><img src="carousel/news-3.jpg" alt="신문형 캐러셀 샘플 3" loading="lazy"></article>
-          <article class="slide"><img src="carousel/news-4.jpg" alt="신문형 캐러셀 샘플 4" loading="lazy"></article>
-        </div>
-      </div>
-      <div>
-        <div class="set-head"><h3>뷰티 카탈로그형</h3><span>여백 · 세리프 · 성분 리스트</span></div>
-        <div class="rail">
-          <article class="slide"><img src="carousel/beauty-1.jpg" alt="뷰티형 캐러셀 샘플 1" loading="lazy"></article>
-          <article class="slide"><img src="carousel/beauty-2.jpg" alt="뷰티형 캐러셀 샘플 2" loading="lazy"></article>
-          <article class="slide"><img src="carousel/beauty-3.jpg" alt="뷰티형 캐러셀 샘플 3" loading="lazy"></article>
-          <article class="slide"><img src="carousel/beauty-4.jpg" alt="뷰티형 캐러셀 샘플 4" loading="lazy"></article>
-        </div>
-      </div>
-      <div>
-        <div class="set-head"><h3>정보 대시보드형</h3><span>비교표 · 숫자 · 체크리스트</span></div>
-        <div class="rail">
-          <article class="slide"><img src="carousel/info-1.jpg" alt="정보형 캐러셀 샘플 1" loading="lazy"></article>
-          <article class="slide"><img src="carousel/info-2.jpg" alt="정보형 캐러셀 샘플 2" loading="lazy"></article>
-          <article class="slide"><img src="carousel/info-3.jpg" alt="정보형 캐러셀 샘플 3" loading="lazy"></article>
-          <article class="slide"><img src="carousel/info-4.jpg" alt="정보형 캐러셀 샘플 4" loading="lazy"></article>
-        </div>
-      </div>
-      <div>
-        <div class="set-head"><h3>폴라로이드 / 필름형</h3><span>필름 프레임 · 메모 · 날짜 스탬프</span></div>
-        <div class="rail">
-          <article class="slide"><img src="carousel/mood-1.jpg" alt="감성형 캐러셀 샘플 1" loading="lazy"></article>
-          <article class="slide"><img src="carousel/mood-2.jpg" alt="감성형 캐러셀 샘플 2" loading="lazy"></article>
-          <article class="slide"><img src="carousel/mood-3.jpg" alt="감성형 캐러셀 샘플 3" loading="lazy"></article>
-          <article class="slide"><img src="carousel/mood-4.jpg" alt="감성형 캐러셀 샘플 4" loading="lazy"></article>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="carousel"><div class="wrap">
+<div class="sec-head"><span class="no">02</span><h2>Carousel Design</h2><span class="note">스타일 샘플 4종 · 옆으로 넘겨보세요</span></div>
+<div class="sets">
+<div><div class="set-head"><h3>신문 / 매거진형</h3><span>헤드라인 · 타임라인 · A/B 투표</span></div><div class="rail">
+<article class="slide"><img src="carousel/news-1.jpg" alt="신문형 캐러셀 샘플 1" loading="lazy"></article>
+<article class="slide"><img src="carousel/news-2.jpg" alt="신문형 캐러셀 샘플 2" loading="lazy"></article>
+<article class="slide"><img src="carousel/news-3.jpg" alt="신문형 캐러셀 샘플 3" loading="lazy"></article>
+<article class="slide"><img src="carousel/news-4.jpg" alt="신문형 캐러셀 샘플 4" loading="lazy"></article></div></div>
+<div><div class="set-head"><h3>뷰티 카탈로그형</h3><span>여백 · 세리프 · 성분 리스트</span></div><div class="rail">
+<article class="slide"><img src="carousel/beauty-1.jpg" alt="뷰티형 캐러셀 샘플 1" loading="lazy"></article>
+<article class="slide"><img src="carousel/beauty-2.jpg" alt="뷰티형 캐러셀 샘플 2" loading="lazy"></article>
+<article class="slide"><img src="carousel/beauty-3.jpg" alt="뷰티형 캐러셀 샘플 3" loading="lazy"></article>
+<article class="slide"><img src="carousel/beauty-4.jpg" alt="뷰티형 캐러셀 샘플 4" loading="lazy"></article></div></div>
+<div><div class="set-head"><h3>정보 대시보드형</h3><span>비교표 · 숫자 · 체크리스트</span></div><div class="rail">
+<article class="slide"><img src="carousel/info-1.jpg" alt="정보형 캐러셀 샘플 1" loading="lazy"></article>
+<article class="slide"><img src="carousel/info-2.jpg" alt="정보형 캐러셀 샘플 2" loading="lazy"></article>
+<article class="slide"><img src="carousel/info-3.jpg" alt="정보형 캐러셀 샘플 3" loading="lazy"></article>
+<article class="slide"><img src="carousel/info-4.jpg" alt="정보형 캐러셀 샘플 4" loading="lazy"></article></div></div>
+<div><div class="set-head"><h3>폴라로이드 / 필름형</h3><span>필름 프레임 · 메모 · 날짜 스탬프</span></div><div class="rail">
+<article class="slide"><img src="carousel/mood-1.jpg" alt="감성형 캐러셀 샘플 1" loading="lazy"></article>
+<article class="slide"><img src="carousel/mood-2.jpg" alt="감성형 캐러셀 샘플 2" loading="lazy"></article>
+<article class="slide"><img src="carousel/mood-3.jpg" alt="감성형 캐러셀 샘플 3" loading="lazy"></article>
+<article class="slide"><img src="carousel/mood-4.jpg" alt="감성형 캐러셀 샘플 4" loading="lazy"></article></div></div>
+</div></div></section>
 
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head"><span class="no">03</span><h2>Services</h2></div>
-    <ul class="services">
-      <li><span class="no">01</span><h3>숏폼 영상 편집</h3><p>릴스 · 쇼츠 · 틱톡. 컷 편집, 훅 타이틀, 자막, 효과음과 BGM까지.</p></li>
-      <li><span class="no">02</span><h3>캐러셀 디자인</h3><p>인스타그램 캐러셀과 카드뉴스. 소재에 맞는 포맷으로 설계합니다.</p></li>
-      <li><span class="no">03</span><h3>썸네일 · 타이틀</h3><p>첫 화면에서 멈추게 하는 문구와 화면 구성.</p></li>
-      <li><span class="no">04</span><h3>콘텐츠 기획</h3><p>소재 선정부터 구성, 대본 방향까지 함께 정합니다.</p></li>
-    </ul>
-  </div>
-</section>
+<section id="services"><div class="wrap">
+<div class="sec-head"><span class="no">03</span><h2>Services</h2></div>
+<ul class="services">
+<li><span class="no">01</span><h3>숏폼 영상 편집</h3><p>릴스 · 쇼츠 · 틱톡. 컷 편집, 훅 타이틀, 자막, 효과음과 BGM까지.</p></li>
+<li><span class="no">02</span><h3>캐러셀 디자인</h3><p>인스타그램 캐러셀과 카드뉴스. 소재에 맞는 포맷으로 설계합니다.</p></li>
+<li><span class="no">03</span><h3>썸네일 · 타이틀</h3><p>첫 화면에서 멈추게 하는 문구와 화면 구성.</p></li>
+<li><span class="no">04</span><h3>콘텐츠 기획</h3><p>소재 선정부터 구성, 대본 방향까지 함께 정합니다.</p></li>
+</ul></div></section>
 
-<section id="about">
-  <div class="wrap">
-    <div class="sec-head"><span class="no">04</span><h2>About</h2></div>
-    <div class="about">
-      <div>
-        <p>디자인으로 시작해 콘텐츠 제작까지, 화면을 만드는 일을 오래 해왔습니다. 편집 디자인에서 익힌 타이포그래피와 레이아웃 감각을 숏폼과 캐러셀에 그대로 가져옵니다.</p>
-        <p>작업은 전 과정 온라인으로 진행합니다.</p>
-      </div>
-      <ul class="career">
-        <li>시각디자인 전공<span>—</span></li>
-        <li>편집 디자인<span>10년</span></li>
-        <li>콘텐츠 제작 · 영상 제작<span>7년</span></li>
-        <li>주요 작업<span>숏폼 · 캐러셀 · 카드뉴스</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
+<section id="about"><div class="wrap">
+<div class="sec-head"><span class="no">04</span><h2>About</h2></div>
+<div class="about"><div>
+<p>디자인으로 시작해 콘텐츠 제작까지, 화면을 만드는 일을 오래 해왔습니다. 편집 디자인에서 익힌 타이포그래피와 레이아웃 감각을 숏폼과 캐러셀에 그대로 가져옵니다.</p>
+<p>예쁘게만 자르는 편집이 아니라, 눌리고 끝까지 보게 되는 구조로 설계합니다. 작업은 전 과정 온라인으로 진행합니다.</p>
+</div>
+<ul class="career">
+<li>시각디자인 전공<span>—</span></li>
+<li>편집 디자인<span>10년차</span></li>
+<li>콘텐츠 제작 · 영상 제작<span>7년차</span></li>
+<li>주요 작업<span>숏폼 · 캐러셀 · 카드뉴스</span></li>
+</ul></div></div></section>
 
-<section id="contact" class="contact">
-  <div class="wrap">
-    <div class="sec-head"><span class="no">05</span><h2>Contact</h2></div>
-    <a class="mail" href="mailto:576design2@gmail.com">576design2@gmail.com</a>
-    <p>작업 문의는 이메일로 보내주세요.</p>
-  </div>
-</section>
+<section id="contact" class="contact"><div class="wrap">
+<div class="sec-head"><span class="no">05</span><h2>Contact</h2></div>
+<a class="mail" href="mailto:576design2@gmail.com">576design2@gmail.com</a>
+<p>작업 문의는 이메일로 보내주세요. 영상 종류와 원하는 방향을 함께 알려주시면 빠르게 답드립니다.</p>
+</div></section>
 
-<footer>
-  <div class="wrap">
-    <span>오진욱 — Video Editor &amp; Content Designer</span>
-    <span>© 2026</span>
-  </div>
-</footer>
-
+<footer><div class="wrap"><span>오진욱 — Video Editor &amp; Content Designer</span><span>© 2026</span></div></footer>
 </body>
 </html>
